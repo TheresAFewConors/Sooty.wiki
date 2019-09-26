@@ -15,5 +15,7 @@ This Wiki is the main source of documentation for Sooty.
  - Getting Started
  - Suggested Usage
  - Tutorials
+ - Reporting Bugs
+ - Contributing to the project
 
 
