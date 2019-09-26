@@ -7,7 +7,7 @@ Welcome to Sooty.
 
 This Wiki is the main source of documentation for Sooty. 
 
-# This Wiki is currently under construction, as such many aspects may be missing.
+### This Wiki is currently under construction, as such many aspects may be missing.
 
 #### Contents
 
