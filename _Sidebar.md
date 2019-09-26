@@ -1,4 +1,4 @@
-#### Navigation
+### Navigation
 
  - [Home](https://github.com/TheresAFewConors/Sooty/wiki/Home)
  - [What is Sooty?](https://github.com/TheresAFewConors/Sooty/wiki/What-is-Sooty)
