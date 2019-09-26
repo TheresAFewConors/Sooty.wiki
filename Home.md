@@ -13,7 +13,7 @@ This Wiki is the main source of documentation for Sooty.
  - [Home](https://github.com/TheresAFewConors/Sooty/wiki)
  - [What is Sooty?](https://github.com/TheresAFewConors/Sooty/wiki/What-is-Sooty?)
  - [Getting Started](https://github.com/TheresAFewConors/Sooty/wiki/What-is-Sooty%3F)
- - Suggested Usage
+ - [Suggested Usage](https://github.com/TheresAFewConors/Sooty/wiki/Suggested-Usage)
  - Changelog
  - Tutorials
  - Reporting Bugs
