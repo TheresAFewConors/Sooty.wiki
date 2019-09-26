@@ -10,9 +10,9 @@ This Wiki is the main source of documentation for Sooty.
 ### This Wiki is currently under construction, as such many aspects may be missing.
 
 #### Contents
-
- - What is Sooty?
- - Getting Started
+ - [Home](https://github.com/TheresAFewConors/Sooty/wiki)
+ - [What is Sooty?](https://github.com/TheresAFewConors/Sooty/wiki/What-is-Sooty)
+ - [Getting Started](https://github.com/TheresAFewConors/Sooty/wiki/Getting-Started)
  - Suggested Usage
  - Tutorials
  - Reporting Bugs
