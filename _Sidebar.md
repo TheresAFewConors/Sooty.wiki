@@ -1,0 +1,2 @@
+ - [Home]()
+ - [Getting Started](https://github.com/TheresAFewConors/Sooty/wiki/Getting-Started)
