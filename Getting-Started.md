@@ -13,6 +13,12 @@ Getting started with Sooty begins by downloading or cloning the repo. Assuming P
    - [URLScan.io API Key](https://urlscan.io/about-api/)
    - [AbuseIPDB API Key](https://www.abuseipdb.com/api)
    - [HaveIBeenPwned API Key](https://haveibeenpwned.com/API/Key)
+   - [PhishTank API Key](https://www.phishtank.com/api_info.php)
+ - For PhishTank support, an unique app name is also required as an additional field. Simply update the `config.yaml` file with your unique name.
+ 
+![](https://github.com/TheresAFewConors/Sooty/blob/master/readmeimages/example_config.png)
+
+ 
 
 
 
